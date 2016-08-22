@@ -1,1 +1,0 @@
-#C# library wrapped by C++/CLI Bridge used in Native C
