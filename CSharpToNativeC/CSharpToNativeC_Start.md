@@ -10,4 +10,4 @@ The goal of this tutorial is to learn how to access and use a managed C# .Net li
 3. What the [#define Directive](https://msdn.microsoft.com/en-us/library/teas0593.aspx) is. <br>
 
 #Steps
-1. Create a simple C# Library.
+1. [Create a simple C# library](wiki/CSharpToNativeC_CreateSharp)
